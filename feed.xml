@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+<title>The_weekly_Optimist</title>
+<link>https://stodio-dev.github.io/weekly-optimist-feed/</link>
+<description><![CDATA[Every week, the breakthroughs that are shaping our future: AI, space, materials, medicine, energy and more. Each episode turns one week of real science and tech news into an easy, optimistic conversation, in English and in Hebrew, plus a short Hebrew brief.
+Researched and voiced by AI, curated by a human.]]></description>
+<language>en-us</language>
+<copyright>The_weekly_Optimist</copyright>
+<generator>publish_rss.py</generator>
+<lastBuildDate>Mon, 14 Dec 2026 18:42:32 GMT</lastBuildDate>
+<atom:link href="https://stodio-dev.github.io/weekly-optimist-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<itunes:author>The_weekly_Optimist</itunes:author>
+<itunes:summary>Every week, the breakthroughs that are shaping our future: AI, space, materials, medicine, energy and more. Each episode turns one week of real science and tech news into an easy, optimistic conversation, in English and in Hebrew, plus a short Hebrew brief.
+Researched and voiced by AI, curated by a human.</itunes:summary>
+<itunes:type>episodic</itunes:type>
+<itunes:explicit>false</itunes:explicit>
+<itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
+<itunes:image href="https://stodio-dev.github.io/weekly-optimist-feed/artwork/show.jpg"/>
+<image><url>https://stodio-dev.github.io/weekly-optimist-feed/artwork/show.jpg</url><title>The_weekly_Optimist</title><link>https://stodio-dev.github.io/weekly-optimist-feed/</link></image>
+<podcast:guid>63a916c6-66ca-5e00-a19d-916c42c6447b</podcast:guid>
+<podcast:medium>podcast</podcast:medium>
+<item>
+<title><![CDATA[תקציר: כימותרפיה בצמחי טבק ושליטה מגנטית בתותבות – שכתוב תקשורת התא, טקסול מצמחים ומגנטים בשריר]]></title>
+<description><![CDATA[<p>תקציר של שתי דקות: ארבעה שינויים מולקולריים קטנים באנזים הקשור לסרטן שמשכתבים את התקשורת בתא, צמחי טבק מהונדסים שמייצרים את תרופת הכימותרפיה טקסול, ומגנטים זעירים שמושתלים עמוק בשריר ומחזירים תחושה טבעית לתותבות יד.</p>
+]]></description>
+<content:encoded><![CDATA[<p>תקציר של שתי דקות: ארבעה שינויים מולקולריים קטנים באנזים הקשור לסרטן שמשכתבים את התקשורת בתא, צמחי טבק מהונדסים שמייצרים את תרופת הכימותרפיה טקסול, ומגנטים זעירים שמושתלים עמוק בשריר ומחזירים תחושה טבעית לתותבות יד.</p>
+]]></content:encoded>
+<guid isPermaLink="false">ab8f8ac3-406c-4b26-8422-4b5ef74597a0</guid>
+<pubDate>Mon, 14 Dec 2026 11:24:30 GMT</pubDate>
+<dc:creator>The_weekly_Optimist</dc:creator>
+<enclosure url="https://github.com/stodio-dev/weekly-optimist-feed/releases/download/ep-2026-12-14-ab8f8ac3/2026-12-14_he_ab8f8ac3.mp3" length="2593573" type="audio/mpeg"/>
+<itunes:title><![CDATA[תקציר: כימותרפיה בצמחי טבק ושליטה מגנטית בתותבות – שכתוב תקשורת התא, טקסול מצמחים ומגנטים בשריר]]></itunes:title>
+<itunes:summary>תקציר של שתי דקות: ארבעה שינויים מולקולריים קטנים באנזים הקשור לסרטן שמשכתבים את התקשורת בתא, צמחי טבק מהונדסים שמייצרים את תרופת הכימותרפיה טקסול, ומגנטים זעירים שמושתלים עמוק בשריר ומחזירים תחושה טבעית לתותבות יד.</itunes:summary>
+<itunes:duration>00:02:10</itunes:duration>
+<itunes:image href="https://stodio-dev.github.io/weekly-optimist-feed/artwork/episodes/2026-12-14_he_ab8f8ac3.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title><![CDATA[Reprogramming Spacetime and Human Biology: Quantum Time Fuzziness, Rewired Enzymes & Taxol Tobacco]]></title>
+<description><![CDATA[<p>Seven breakthroughs from December: a silicon cantilever nearing the quantum regime, fuzziness in time itself, four edits that rewire SRC kinase, AI decoding glioblastoma, tobacco making Taxol, magnets restoring prosthetic hand sense, and the Higgs decay to muons.</p>
+]]></description>
+<content:encoded><![CDATA[<p>Seven breakthroughs from December: a silicon cantilever nearing the quantum regime, fuzziness in time itself, four edits that rewire SRC kinase, AI decoding glioblastoma, tobacco making Taxol, magnets restoring prosthetic hand sense, and the Higgs decay to muons.</p>
+]]></content:encoded>
+<guid isPermaLink="false">74e2cb2b-27bc-4339-a121-14faca67d8fc</guid>
+<pubDate>Mon, 14 Dec 2026 05:57:04 GMT</pubDate>
+<dc:creator>The_weekly_Optimist</dc:creator>
+<enclosure url="https://github.com/stodio-dev/weekly-optimist-feed/releases/download/ep-2026-12-14-74e2cb2b/2026-12-14_en_74e2cb2b.mp3" length="24792953" type="audio/mpeg"/>
+<itunes:title><![CDATA[Reprogramming Spacetime and Human Biology: Quantum Time Fuzziness, Rewired Enzymes & Taxol Tobacco]]></itunes:title>
+<itunes:summary>Seven breakthroughs from December: a silicon cantilever nearing the quantum regime, fuzziness in time itself, four edits that rewire SRC kinase, AI decoding glioblastoma, tobacco making Taxol, magnets restoring prosthetic hand sense, and the Higgs decay to muons.</itunes:summary>
+<itunes:duration>00:20:40</itunes:duration>
+<itunes:image href="https://stodio-dev.github.io/weekly-optimist-feed/artwork/episodes/2026-12-14_en_74e2cb2b.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title><![CDATA[טשטוש הזמן הקוונטי ושתלים מגנטיים בשריר: זיז סיליקון על סף הקוונטים, טבק שמייצר טקסול והיגס למיואונים]]></title>
+<description><![CDATA[<p>שבע פריצות דרך מדצמבר: זיז סיליקון על סף המצב הקוונטי, טשטוש קוונטי בזמן עצמו, ארבעה שינויים באנזים SRC שמתכנתים מחדש איתות בתאים, בינה מלאכותית שמפענחת את החוקים המרחביים של גליובלסטומה, צמחי טבק שמייצרים את התרופה טקסול, מגנטים בשרירי הזרוע שמחזירים תחושת מיקום ליד תותבת ועדות לדעיכת היגס לשני מיואונים.</p>
+]]></description>
+<content:encoded><![CDATA[<p>שבע פריצות דרך מדצמבר: זיז סיליקון על סף המצב הקוונטי, טשטוש קוונטי בזמן עצמו, ארבעה שינויים באנזים SRC שמתכנתים מחדש איתות בתאים, בינה מלאכותית שמפענחת את החוקים המרחביים של גליובלסטומה, צמחי טבק שמייצרים את התרופה טקסול, מגנטים בשרירי הזרוע שמחזירים תחושת מיקום ליד תותבת ועדות לדעיכת היגס לשני מיואונים.</p>
+]]></content:encoded>
+<guid isPermaLink="false">52186161-ac13-4ece-a665-ea13311a171c</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:51 GMT</pubDate>
+<dc:creator>The_weekly_Optimist</dc:creator>
+<enclosure url="https://github.com/stodio-dev/weekly-optimist-feed/releases/download/ep-2026-12-14-52186161/2026-12-14_he_52186161.mp3" length="15254602" type="audio/mpeg"/>
+<itunes:title><![CDATA[טשטוש הזמן הקוונטי ושתלים מגנטיים בשריר: זיז סיליקון על סף הקוונטים, טבק שמייצר טקסול והיגס למיואונים]]></itunes:title>
+<itunes:summary>שבע פריצות דרך מדצמבר: זיז סיליקון על סף המצב הקוונטי, טשטוש קוונטי בזמן עצמו, ארבעה שינויים באנזים SRC שמתכנתים מחדש איתות בתאים, בינה מלאכותית שמפענחת את החוקים המרחביים של גליובלסטומה, צמחי טבק שמייצרים את התרופה טקסול, מגנטים בשרירי הזרוע שמחזירים תחושת מיקום ליד תותבת ועדות לדעיכת היגס לשני מיואונים.</itunes:summary>
+<itunes:duration>00:12:43</itunes:duration>
+<itunes:image href="https://stodio-dev.github.io/weekly-optimist-feed/artwork/episodes/2026-12-14_he_52186161.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title><![CDATA[תקציר: פיצוח הצפנות, חומרים חדשים ומחשוב באור – חולשות שגילה AI, חומרי MXene ומשטח-על אופטי]]></title>
+<description><![CDATA[<p>תקציר של שתי דקות: מודלי AI שחושפים חולשות מתמטיות נסתרות בהצפנות נפוצות ומאיצים את המעבר להצפנה פוסט-קוונטית, כריית מאגרי כימיה היסטוריים בעזרת AI שהובילה ל-11 חומרי MXene דו-ממדיים חדשים, ומשטח-על אופטי שמשתמש באור כדי לצלם תאי סרטן חיים ללא צבעים או חשמל.</p>
+]]></description>
+<content:encoded><![CDATA[<p>תקציר של שתי דקות: מודלי AI שחושפים חולשות מתמטיות נסתרות בהצפנות נפוצות ומאיצים את המעבר להצפנה פוסט-קוונטית, כריית מאגרי כימיה היסטוריים בעזרת AI שהובילה ל-11 חומרי MXene דו-ממדיים חדשים, ומשטח-על אופטי שמשתמש באור כדי לצלם תאי סרטן חיים ללא צבעים או חשמל.</p>
+]]></content:encoded>
+<guid isPermaLink="false">0afce058-ca66-4e14-86c4-d7f7ee00035b</guid>
+<pubDate>Mon, 07 Dec 2026 16:55:27 GMT</pubDate>
+<dc:creator>The_weekly_Optimist</dc:creator>
+<enclosure url="https://github.com/stodio-dev/weekly-optimist-feed/releases/download/ep-2026-12-07-0afce058/2026-12-07_he_0afce058.mp3" length="2689181" type="audio/mpeg"/>
+<itunes:title><![CDATA[תקציר: פיצוח הצפנות, חומרים חדשים ומחשוב באור – חולשות שגילה AI, חומרי MXene ומשטח-על אופטי]]></itunes:title>
+<itunes:summary>תקציר של שתי דקות: מודלי AI שחושפים חולשות מתמטיות נסתרות בהצפנות נפוצות ומאיצים את המעבר להצפנה פוסט-קוונטית, כריית מאגרי כימיה היסטוריים בעזרת AI שהובילה ל-11 חומרי MXene דו-ממדיים חדשים, ומשטח-על אופטי שמשתמש באור כדי לצלם תאי סרטן חיים ללא צבעים או חשמל.</itunes:summary>
+<itunes:duration>00:02:14</itunes:duration>
+<itunes:image href="https://stodio-dev.github.io/weekly-optimist-feed/artwork/episodes/2026-12-07_he_0afce058.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title><![CDATA[AI Exposes Flaws in Modern Encryption: Superconductor Clues, New MXenes & Asteroid Sampling]]></title>
+<description><![CDATA[<p>Seven breakthroughs from December: AI-found encryption flaws speeding the post-quantum shift, nickelate superconductor clues, bismuth sulfide solar gains, CERN hints of QCD instantons, 11 new AI-mined MXenes, China's sampling of asteroid Kamo'oalewa, and a metasurface that images unstained cancer cells.</p>
+]]></description>
+<content:encoded><![CDATA[<p>Seven breakthroughs from December: AI-found encryption flaws speeding the post-quantum shift, nickelate superconductor clues, bismuth sulfide solar gains, CERN hints of QCD instantons, 11 new AI-mined MXenes, China's sampling of asteroid Kamo'oalewa, and a metasurface that images unstained cancer cells.</p>
+]]></content:encoded>
+<guid isPermaLink="false">1e586f0e-b325-441f-903c-b5e0ec1edb05</guid>
+<pubDate>Mon, 07 Dec 2026 16:54:57 GMT</pubDate>
+<dc:creator>The_weekly_Optimist</dc:creator>
+<enclosure url="https://github.com/stodio-dev/weekly-optimist-feed/releases/download/ep-2026-12-07-1e586f0e/2026-12-07_en_1e586f0e.mp3" length="27615745" type="audio/mpeg"/>
+<itunes:title><![CDATA[AI Exposes Flaws in Modern Encryption: Superconductor Clues, New MXenes & Asteroid Sampling]]></itunes:title>
+<itunes:summary>Seven breakthroughs from December: AI-found encryption flaws speeding the post-quantum shift, nickelate superconductor clues, bismuth sulfide solar gains, CERN hints of QCD instantons, 11 new AI-mined MXenes, China&#x27;s sampling of asteroid Kamo&#x27;oalewa, and a metasurface that images unstained cancer cells.</itunes:summary>
+<itunes:duration>00:23:01</itunes:duration>
+<itunes:image href="https://stodio-dev.github.io/weekly-optimist-feed/artwork/episodes/2026-12-07_en_1e586f0e.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title><![CDATA[מסדקים בהצפנה ועד נחיתה על אסטרואיד: בינה מלאכותית, על-מוליכות ותאים סולריים]]></title>
+<description><![CDATA[<p>שבע פריצות דרך מדצמבר: AI שחושף חולשות בהצפנה, רמזים לצימוד קוונטי בשכבות ניקל בדרך לעל-מוליכות בטמפרטורת החדר, ביסמות גופרתי שמקטין אובדן מטען סולרי ב-75%, רמזים לאינסטנטונים ב-CERN, גילוי 11 חומרי MXene דו-ממדיים, דגימת האסטרואיד קאמואלאווה ומשטח-על שמצלם תאי סרטן ללא צביעה.</p>
+]]></description>
+<content:encoded><![CDATA[<p>שבע פריצות דרך מדצמבר: AI שחושף חולשות בהצפנה, רמזים לצימוד קוונטי בשכבות ניקל בדרך לעל-מוליכות בטמפרטורת החדר, ביסמות גופרתי שמקטין אובדן מטען סולרי ב-75%, רמזים לאינסטנטונים ב-CERN, גילוי 11 חומרי MXene דו-ממדיים, דגימת האסטרואיד קאמואלאווה ומשטח-על שמצלם תאי סרטן ללא צביעה.</p>
+]]></content:encoded>
+<guid isPermaLink="false">108fd78e-61b1-48ca-ab04-fedc82d3764a</guid>
+<pubDate>Mon, 07 Dec 2026 16:53:23 GMT</pubDate>
+<dc:creator>The_weekly_Optimist</dc:creator>
+<enclosure url="https://github.com/stodio-dev/weekly-optimist-feed/releases/download/ep-2026-12-07-108fd78e/2026-12-07_he_108fd78e.mp3" length="19685492" type="audio/mpeg"/>
+<itunes:title><![CDATA[מסדקים בהצפנה ועד נחיתה על אסטרואיד: בינה מלאכותית, על-מוליכות ותאים סולריים]]></itunes:title>
+<itunes:summary>שבע פריצות דרך מדצמבר: AI שחושף חולשות בהצפנה, רמזים לצימוד קוונטי בשכבות ניקל בדרך לעל-מוליכות בטמפרטורת החדר, ביסמות גופרתי שמקטין אובדן מטען סולרי ב-75%, רמזים לאינסטנטונים ב-CERN, גילוי 11 חומרי MXene דו-ממדיים, דגימת האסטרואיד קאמואלאווה ומשטח-על שמצלם תאי סרטן ללא צביעה.</itunes:summary>
+<itunes:duration>00:16:24</itunes:duration>
+<itunes:image href="https://stodio-dev.github.io/weekly-optimist-feed/artwork/episodes/2026-12-07_he_108fd78e.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title><![CDATA[Living Brain Chips and Gravity Messages: Attosecond X-rays, P-Wave Magnetism, Antimatter Trap & Nerve Repair]]></title>
+<description><![CDATA[<p>Seven breakthroughs from one week of science: a living neuron biocomputer, attosecond X-ray pulses, P-wave magnetism, a message sent through a wall with gravity, a trapped antimatter particle, a cancer metastasis tissue chip, and a protein switch that blocks nerve regrowth.</p>
+]]></description>
+<content:encoded><![CDATA[<p>Seven breakthroughs from one week of science: a living neuron biocomputer, attosecond X-ray pulses, P-wave magnetism, a message sent through a wall with gravity, a trapped antimatter particle, a cancer metastasis tissue chip, and a protein switch that blocks nerve regrowth.</p>
+]]></content:encoded>
+<guid isPermaLink="false">bed2c0bc-578d-4f3b-8650-9a243ff9b815</guid>
+<pubDate>Tue, 01 Dec 2026 19:58:53 GMT</pubDate>
+<dc:creator>The_weekly_Optimist</dc:creator>
+<enclosure url="https://github.com/stodio-dev/weekly-optimist-feed/releases/download/ep-2026-12-01-bed2c0bc/2026-12-01_en_bed2c0bc.mp3" length="28625639" type="audio/mpeg"/>
+<itunes:title><![CDATA[Living Brain Chips and Gravity Messages: Attosecond X-rays, P-Wave Magnetism, Antimatter Trap & Nerve Repair]]></itunes:title>
+<itunes:summary>Seven breakthroughs from one week of science: a living neuron biocomputer, attosecond X-ray pulses, P-wave magnetism, a message sent through a wall with gravity, a trapped antimatter particle, a cancer metastasis tissue chip, and a protein switch that blocks nerve regrowth.</itunes:summary>
+<itunes:duration>00:23:51</itunes:duration>
+<itunes:image href="https://stodio-dev.github.io/weekly-optimist-feed/artwork/episodes/2026-12-01_en_bed2c0bc.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title><![CDATA[The Daily Optimist: Base-Edited CAR-T, Deep Space Lasers & Iberian Lynx Recovery]]></title>
+<description><![CDATA[<p>In this episode of The Daily Optimist, host Alex and scientist Maya break down five game-changing scientific and technological breakthroughs:</p><p><br></p><p>* Base-Edited Universal CAR-T Cells: Clinicians at Great Ormond Street Hospital used hyper-precise single-nucleotide base editing on donor T-cells to induce deep remission in a 13-year-old patient with relapsed T-cell leukemia. This world-first trial overcomes fratricide and donor rejection, opening the door for off-the-shelf cancer immunotherapies.</p><p><br></p><p>* Fervo Energy’s Geothermal Milestone: By adapting shale drilling techniques to deep hot rock, Fervo Energy reduced drilling times by 70% and generated 16 megawatts of clean electricity at Utah&#39;s Cape Station. The breakthrough validates enhanced geothermal energy as a scalable source for 24/7 carbon-free baseload power.</p><p><br></p><p>* NASA&#39;s Deep Space Laser Communication: NASA’s Psyche spacecraft successfully beamed a 4K video from 19 million miles away using infrared lasers at broadband speeds up to 267 Mbps. This optical technology provides up to 100 times higher data capacity than traditional radio systems, paving the way for future Mars exploration.</p><p><br></p><p>* Breakthrough in Fault-Tolerant Quantum Computing: Researchers from Harvard and QuEra operated 48 logical qubits using neutral-atom arrays to execute deep, error-corrected quantum algorithms. The result demonstrates clear error suppression and marks a major leap into practical, fault-tolerant quantum computing.</p><p><br></p><p>* Iberian Lynx Conservation Triumph: Following two decades of cross-border captive breeding and habitat protection, the wild population of Iberian lynxes officially surpassed 2,000 individuals. This unprecedented recovery led the IUCN to downgrade the feline&#39;s extinction risk from Endangered to Vulnerable.</p><p><br></p><p><br></p>
+]]></description>
+<content:encoded><![CDATA[<p>In this episode of The Daily Optimist, host Alex and scientist Maya break down five game-changing scientific and technological breakthroughs:</p><p><br></p><p>* Base-Edited Universal CAR-T Cells: Clinicians at Great Ormond Street Hospital used hyper-precise single-nucleotide base editing on donor T-cells to induce deep remission in a 13-year-old patient with relapsed T-cell leukemia. This world-first trial overcomes fratricide and donor rejection, opening the door for off-the-shelf cancer immunotherapies.</p><p><br></p><p>* Fervo Energy’s Geothermal Milestone: By adapting shale drilling techniques to deep hot rock, Fervo Energy reduced drilling times by 70% and generated 16 megawatts of clean electricity at Utah&#39;s Cape Station. The breakthrough validates enhanced geothermal energy as a scalable source for 24/7 carbon-free baseload power.</p><p><br></p><p>* NASA&#39;s Deep Space Laser Communication: NASA’s Psyche spacecraft successfully beamed a 4K video from 19 million miles away using infrared lasers at broadband speeds up to 267 Mbps. This optical technology provides up to 100 times higher data capacity than traditional radio systems, paving the way for future Mars exploration.</p><p><br></p><p>* Breakthrough in Fault-Tolerant Quantum Computing: Researchers from Harvard and QuEra operated 48 logical qubits using neutral-atom arrays to execute deep, error-corrected quantum algorithms. The result demonstrates clear error suppression and marks a major leap into practical, fault-tolerant quantum computing.</p><p><br></p><p>* Iberian Lynx Conservation Triumph: Following two decades of cross-border captive breeding and habitat protection, the wild population of Iberian lynxes officially surpassed 2,000 individuals. This unprecedented recovery led the IUCN to downgrade the feline&#39;s extinction risk from Endangered to Vulnerable.</p><p><br></p><p><br></p>
+]]></content:encoded>
+<guid isPermaLink="false">6d720346-dba2-4f0e-80fc-e1c7e66c427d</guid>
+<pubDate>Mon, 24 Aug 2026 07:31:01 GMT</pubDate>
+<dc:creator>The_weekly_Optimist</dc:creator>
+<enclosure url="https://github.com/stodio-dev/weekly-optimist-feed/releases/download/ep-2026-08-24-6d720346/2026-08-24_en_6d720346.mp3" length="58210604" type="audio/mpeg"/>
+<itunes:title><![CDATA[The Daily Optimist: Base-Edited CAR-T, Deep Space Lasers & Iberian Lynx Recovery]]></itunes:title>
+<itunes:summary>In this episode of The Daily Optimist, host Alex and scientist Maya break down five game-changing scientific and technological breakthroughs:
+
+
+* Base-Edited Universal CAR-T Cells: Clinicians at Great Ormond Street Hospital used hyper-precise single-nucleotide base editing on donor T-cells to induce deep remission in a 13-year-old patient with relapsed T-cell leukemia. This world-first trial overcomes fratricide and donor rejection, opening the door for off-the-shelf cancer immunotherapies.
+
+
+* Fervo Energy’s Geothermal Milestone: By adapting shale drilling techniques to deep hot rock, Fervo Energy reduced drilling times by 70% and generated 16 megawatts of clean electricity at Utah&#x27;s Cape Station. The breakthrough validates enhanced geothermal energy as a scalable source for 24/7 carbon-free baseload power.
+
+
+* NASA&#x27;s Deep Space Laser Communication: NASA’s Psyche spacecraft successfully beamed a 4K video from 19 million miles away using infrared lasers at broadband speeds up to 267 Mbps. This optical technology provides up to 100 times higher data capacity than traditional radio systems, paving the way for future Mars exploration.
+
+
+* Breakthrough in Fault-Tolerant Quantum Computing: Researchers from Harvard and QuEra operated 48 logical qubits using neutral-atom arrays to execute deep, error-corrected quantum algorithms. The result demonstrates clear error suppression and marks a major leap into practical, fault-tolerant quantum computing.
+
+
+* Iberian Lynx Conservation Triumph: Following two decades of cross-border captive breeding and habitat protection, the wild population of Iberian lynxes officially surpassed 2,000 individuals. This unprecedented recovery led the IUCN to downgrade the feline&#x27;s extinction risk from Endangered to Vulnerable.</itunes:summary>
+<itunes:duration>00:20:13</itunes:duration>
+<itunes:image href="https://stodio-dev.github.io/weekly-optimist-feed/artwork/episodes/2026-08-24_en_6d720346.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:season>1</itunes:season>
+<itunes:episode>2</itunes:episode>
+</item>
+<item>
+<title><![CDATA[Superbug Vaccine Breakthroughs, Ocean Plastic Extraction & Tiger Recoveries]]></title>
+<description><![CDATA[<p>In this episode of The Daily Optimist, Alex and Dr. Maya break down four monumental breakthroughs in science, technology, and global conservation:</p><p><br></p><p>• Superbug Single-Dose Vaccine: A landmark clinical trial reveals 91.4% efficacy against pan-drug-resistant bacterial pathogens, preserving critical antibiotics.</p><p>• Record Ocean Cleanup Milestone: An AI-driven 2.2km extraction array harvests over 55,000 kg of plastic from the Great Pacific Garbage Patch in a single sweep.</p><p>• AI Decoding Lost Languages: Cross-lingual machine learning models decipher endangered Indigenous dialects and ancient scripts while respecting data sovereignty.</p><p>• Wild Tiger Population Revival: Reversing a century-long decline, wild tiger counts double across South Asia thanks to connected corridors and community stewardship.</p><p><br></p><p>Subscribe for your regular dose of scientific progress, human ingenuity, and hopeful global solutions!</p>
+]]></description>
+<content:encoded><![CDATA[<p>In this episode of The Daily Optimist, Alex and Dr. Maya break down four monumental breakthroughs in science, technology, and global conservation:</p><p><br></p><p>• Superbug Single-Dose Vaccine: A landmark clinical trial reveals 91.4% efficacy against pan-drug-resistant bacterial pathogens, preserving critical antibiotics.</p><p>• Record Ocean Cleanup Milestone: An AI-driven 2.2km extraction array harvests over 55,000 kg of plastic from the Great Pacific Garbage Patch in a single sweep.</p><p>• AI Decoding Lost Languages: Cross-lingual machine learning models decipher endangered Indigenous dialects and ancient scripts while respecting data sovereignty.</p><p>• Wild Tiger Population Revival: Reversing a century-long decline, wild tiger counts double across South Asia thanks to connected corridors and community stewardship.</p><p><br></p><p>Subscribe for your regular dose of scientific progress, human ingenuity, and hopeful global solutions!</p>
+]]></content:encoded>
+<guid isPermaLink="false">8f01596b-d1fa-4c87-b4b8-b5f64116ef8f</guid>
+<pubDate>Fri, 21 Aug 2026 12:09:11 GMT</pubDate>
+<dc:creator>The_weekly_Optimist</dc:creator>
+<enclosure url="https://github.com/stodio-dev/weekly-optimist-feed/releases/download/ep-2026-08-21-8f01596b/2026-08-21_en_8f01596b.mp3" length="62638124" type="audio/mpeg"/>
+<itunes:title><![CDATA[Superbug Vaccine Breakthroughs, Ocean Plastic Extraction & Tiger Recoveries]]></itunes:title>
+<itunes:summary>In this episode of The Daily Optimist, Alex and Dr. Maya break down four monumental breakthroughs in science, technology, and global conservation:
+
+
+• Superbug Single-Dose Vaccine: A landmark clinical trial reveals 91.4% efficacy against pan-drug-resistant bacterial pathogens, preserving critical antibiotics.
+• Record Ocean Cleanup Milestone: An AI-driven 2.2km extraction array harvests over 55,000 kg of plastic from the Great Pacific Garbage Patch in a single sweep.
+• AI Decoding Lost Languages: Cross-lingual machine learning models decipher endangered Indigenous dialects and ancient scripts while respecting data sovereignty.
+• Wild Tiger Population Revival: Reversing a century-long decline, wild tiger counts double across South Asia thanks to connected corridors and community stewardship.
+
+
+Subscribe for your regular dose of scientific progress, human ingenuity, and hopeful global solutions!</itunes:summary>
+<itunes:duration>00:21:45</itunes:duration>
+<itunes:image href="https://stodio-dev.github.io/weekly-optimist-feed/artwork/episodes/2026-08-21_en_8f01596b.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:season>1</itunes:season>
+<itunes:episode>1</itunes:episode>
+</item>
+</channel>
+</rss>
