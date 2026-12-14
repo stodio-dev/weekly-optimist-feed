@@ -8,9 +8,13 @@ Researched and voiced by AI, curated by a human.]]></description>
 <language>en-us</language>
 <copyright>The_weekly_Optimist</copyright>
 <generator>publish_rss.py</generator>
-<lastBuildDate>Mon, 14 Dec 2026 18:42:32 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 19:05:59 GMT</lastBuildDate>
 <atom:link href="https://stodio-dev.github.io/weekly-optimist-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:author>The_weekly_Optimist</itunes:author>
+<itunes:owner>
+<itunes:name>The_weekly_Optimist</itunes:name>
+<itunes:email>breakthrough-podcast@mail.grokbot.com</itunes:email>
+</itunes:owner>
 <itunes:summary>Every week, the breakthroughs that are shaping our future: AI, space, materials, medicine, energy and more. Each episode turns one week of real science and tech news into an easy, optimistic conversation, in English and in Hebrew, plus a short Hebrew brief.
 Researched and voiced by AI, curated by a human.</itunes:summary>
 <itunes:type>episodic</itunes:type>
